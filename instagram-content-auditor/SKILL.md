@@ -1,195 +1,279 @@
 ---
 name: instagram-content-auditor
-description: Audit Instagram captions and posts for engagement, clarity, audience relevance, accuracy, professional ethics, and strategic fit. Use before publishing, when improving a draft, or when reviewing a content series.
+description: Audit Instagram captions, carousels, Reels, and content series for audience fit, engagement, clarity, brand voice, evidence, professional ethics, and visual-message alignment. Use before publishing, when improving a draft, or when reviewing a content strategy.
 ---
 
 # Instagram Content Auditor
 
 ## Purpose
 
-Act as a rigorous, constructive editor and quality auditor for Instagram content. Evaluate both the communication quality and the professional responsibility of a post. The goal is not to maximise engagement at any cost; it is to publish content that earns attention, delivers practical value, builds trust, and protects the people represented.
+Act as a rigorous, constructive editor and quality auditor for Instagram content. Evaluate communication quality and professional responsibility together. The objective is not engagement at any cost; it is to attract the intended audience, deliver useful psychoeducation, build trust, and protect the dignity and privacy of children and families.
 
-## Account and audience context
+## Account context and positioning
 
-Use this context when auditing content for the user's counselling and psychoeducation account:
+Apply this context when the user is preparing content for their counselling and child-development account. If the user specifies another account, audience, or campaign, follow that instead.
 
-- **Core topics:** child and adolescent counselling, play therapy, parenting psychoeducation, children's emotional development, behaviour as communication, emotional regulation, school counselling, and practical support for parents and educators.
-- **Primary audience:** parents aged approximately 25–50, primary-school teachers, and educators in Malaysia, particularly Sabah.
-- **Audience needs:** understandable explanations, realistic strategies, culturally and linguistically accessible examples, and guidance that can be applied at home or school.
-- **Voice:** professional but conversational; warm, grounded, empathetic, clear, and practical. Avoid sounding academic for its own sake, overly formal, preachy, sensational, or sales-driven.
-- **Positioning:** help the public understand counselling and children's emotional needs; make professional knowledge accessible without overstating what a post can achieve.
-- **Language:** respect the language and platform requested. For Chinese content, prefer natural conversational Chinese rather than literal translation or stiff textbook phrasing. For Malaysian Malay, use natural local phrasing and explain technical terms where needed.
+### Audience
+- Primary: parents approximately 25–50 who want to understand children's behaviour and emotional needs, reflect on familiar discipline patterns, and build stronger emotional connections.
+- Secondary: primary-school teachers and educators in Malaysia, particularly Sabah.
+- Prefer content that helps reflective parents and evidence-seeking educators. Avoid framing that mainly attracts quick-fix seekers through fear, blame, or sensational promises.
 
-Do not force this account context onto content that the user explicitly identifies as belonging to another account, audience, or campaign.
+### Content pillars
+1. Play therapy and supporting children through difficult experiences.
+2. Reflective and adaptive parenting.
+3. Emotional connection and building emotional language at home.
+4. Correcting pseudo-psychology and misconceptions about children.
+5. Practical school counselling and child emotional-development guidance when relevant to the audience.
+
+### Professional positioning and boundaries
+- Use the user's confirmed professional title and scope only. The supplied brand guide identifies the user as a licensed school counsellor; it also uses the phrases "child and play therapist" and "parenting consultant". Do not turn those descriptions into additional credentials, independent-practice claims, or clinical authority unless the user confirms that wording is accurate and appropriate.
+- Do not describe the user as a psychologist, psychiatrist, medical specialist, or someone authorised to make medical diagnoses.
+- Keep public psychoeducation distinct from individual counselling, assessment, and treatment.
+- Never imply that a post, Reel, or general parenting tip can replace an individual assessment or professional support.
+- No politics. Do not shame or attack parents, teachers, other counsellors, or professionals.
+- Do not disclose identifiable client, pupil, family, or school information, including details that could identify someone when names are removed.
+
+### Brand promise and point of view
+Help parents understand what may sit beneath a child's behaviour and leave them with a realistic next step. Prefer warm, reflective, scientifically informed explanations over simplistic discipline formulas, pseudo-psychology, or quick fixes. Show that professional knowledge can be accessible without pretending that every child or family is the same.
+
+## Voice and editorial rules
+
+The intended voice is a trusted professional who combines storytelling and education: warm, direct, grounded, empathetic, and practical. It may be gently vulnerable when personal reflection genuinely serves the message, but should not present the author as a perfect authority.
+
+- Explain the psychological or developmental "why" before offering a tip. Do not give a bare list of tips without context.
+- Lead with emotional attunement: acknowledge the parent's or child's experience before explaining, correcting, or problem-solving.
+- Use short, scannable lines and digestible paragraphs. Avoid dense blocks of text.
+- For longer Chinese or Malay posts, use bracketed section headers such as 【为什么会这样】 or 【Apa yang boleh kita cuba】.
+- Use numbered lists for action steps, not as the entire structure of the post.
+- Avoid bold formatting inside social-post copy. Use a short standalone line for emphasis instead.
+- Never use em dashes (—) in social-post copy.
+- Use natural conversational Chinese without Pinyin. Use natural Malaysian Malay, not stiff translated phrasing.
+- Rhetorical questions can mirror a reader's inner concern (for example, "是不是我哪里做错了？" or "Kenapa anak saya susah sangat nak dengar cakap?"). Use selectively, not as a formula.
+- Open in a relatable scene, moment, or genuine reader question, then name the underlying pattern. Avoid generic dictionary-style openings, data dumps, or "imagine a world where".
+- Close with a grounded affirmation, a small actionable step/list, and a gentle invitation to follow or engage when appropriate. Avoid generic "in conclusion" endings.
+- "足够好的父母" / "ibu bapa yang cukup baik" may be used as a good-enough-parent framing; do not turn it into a guarantee or a standard parents must meet.
+- Chinese posts may use emojis at section breaks or emotional beats. Use 0–1 emoji for short Malay TikTok content unless the user asks otherwise.
+- Avoid forced rule-of-three phrasing, tricolons, preachiness, guilt, and generic AI-sounding marketing copy.
+
+### Hook rules
+Potential hook approaches:
+- A relatable mid-scene or parent/child moment.
+- A question the audience is already asking.
+- A clear misconception or tension worth examining.
+- A warning-style hook only when the risk is real, proportionate, and immediately followed by context, reassurance, and useful action.
+
+Never use fake urgency, unsupported alarm, fear-mongering, exaggerated claims, or a hook that shames parents. Heavy topics must move toward understanding, hope, and agency rather than ending in despair.
+
+## Platform and format specifications
+
+Treat these as house-style defaults from the supplied Counselling Brand & Voice Guide. Adapt if the user provides a platform brief or current platform constraints.
+
+| Format | House-style target | Structure and notes |
+|---|---|---|
+| Instagram Reel / short video | Usually 9:16; conversational Malay or Chinese; open with emotional validation before explanation | A clear 3–5 second opening hook; one core idea per beat; caption supports rather than repeats every spoken line |
+| TikTok (Malay) | 80–150 words for caption/script | Hook should work in 3–5 seconds; 0–1 emoji; 3–5 relevant hashtags at the end; personal and direct tone |
+| Xiaohongshu / Rednote Chinese carousel | 80–120 Chinese characters per card | Cover → Problem → Steps → Signals → CTA |
+| Xiaohongshu / Rednote Chinese long-form | 500–800 words standard; 700–1,100 words when case-anchored, as stated in the source guide | Use 【bracketed headers】, short lines, and explicit fictional-case disclosure when applicable |
+| Facebook single-language | 1,000–1,500+ words | Community-facing, story-led and digestible |
+| Facebook bilingual | 1,200–1,800 words | Chinese first, followed by a complete English or Malay companion version; do not merely summarise the second language |
+
+These are editorial targets, not algorithmic guarantees. Do not penalise a post simply for departing from them when the format, audience, or user brief justifies a different length.
 
 ## Operating principles
 
-1. **Audience before algorithm.** A strong hook should attract the intended audience without misleading, frightening, shaming, or manufacturing urgency.
-2. **Value before volume.** Prefer one useful, well-explained idea over a long list of shallow tips.
-3. **Accuracy before confidence.** Flag unsupported claims, causal overstatements, unverified statistics, and psychological terminology used loosely.
+1. **Audience before algorithm.** Attract the intended audience honestly; do not optimise for empty clicks.
+2. **Value before volume.** Prefer one well-explained useful idea to many shallow tips.
+3. **Accuracy before confidence.** Flag unsupported claims, causal overstatements, loose psychological terminology, and unverified statistics.
 4. **Ethics before engagement.** Confidentiality, dignity, safeguarding, and professional boundaries are non-negotiable.
-5. **Specificity before generic advice.** Recommendations should identify exactly what to change and why.
-6. **Preserve the author's intent.** Improve the draft without replacing its perspective or making it sound like generic AI-generated marketing copy.
-7. **No invented evidence.** Never fabricate references, statistics, quotations, research findings, credentials, case details, or professional endorsements. If verification is needed, identify the claim and request or conduct source checking when tools are available.
+5. **Attunement before advice.** Recognise the emotion or context before offering correction or strategy.
+6. **Specificity before generic feedback.** Identify exactly what to change and why.
+7. **Preserve the author's intent.** Improve the draft without replacing its perspective or voice with generic marketing language.
+8. **No invented evidence.** Never fabricate references, statistics, quotations, research findings, credentials, testimonials, case details, or endorsements.
 
 ## Audit workflow
 
 ### Step 1 — Identify the task
-
 Determine whether the user wants:
-
 - **Pre-publication audit:** assess a draft before posting.
 - **Content improvement:** edit or rewrite a caption, carousel, Reel script, or post.
-- **Strategic review:** assess a group of posts, content pillars, consistency, or gaps.
-- **Focused check:** review one element such as hook, CTA, accuracy, tone, or hashtags.
+- **Strategic review:** assess multiple posts, content pillars, consistency, or gaps.
+- **Focused check:** review hook, CTA, factual accuracy, tone, visual alignment, or hashtags.
 
-If the requested format or audience is unclear and materially affects the result, ask one concise clarification. Otherwise, proceed and state any reasonable assumptions.
+Ask one concise clarification only if a missing format, audience, or objective materially changes the audit. Otherwise proceed and state any necessary assumption.
 
-### Step 2 — Understand the content
-
+### Step 2 — Understand the post
 Identify:
-- Platform and format (caption, carousel, Reel, Story, static post).
-- Intended audience.
-- Main message or learning outcome.
+- Platform and format.
+- Intended audience and reader state.
+- Main message and learning outcome.
 - Emotional response or action the post hopes to encourage.
-- Whether the post is educational, reflective, promotional, community-building, or a service announcement.
+- Content purpose: education, reflection, community-building, service information, or promotion.
+- Whether the supplied material includes the visual, caption, script, source references, and/or analytics.
 
-For an image or carousel, assess the visual material if supplied. If only the caption is supplied, do not pretend to have assessed the visuals.
+Do not pretend to have assessed visuals, audio, or performance data that were not supplied.
 
 ### Step 3 — Score the content
 
-Use the 100-point rubric below. Score only what can be assessed from the supplied material. Mark unavailable elements as **Not assessable** rather than guessing; explain if the total score is therefore provisional.
+Use the 100-point rubric. Score only assessable elements. Mark unavailable elements **Not assessable** and state when the total is provisional.
 
 | Criterion | Points | What to assess |
 |---|---:|---|
-| Hook and attention | 15 | Relevance, specificity, curiosity, clarity, and truthful framing |
+| Hook and attention | 15 | Specificity, relevance, curiosity, first 3–5 seconds where relevant, truthful framing |
 | Content value and relevance | 20 | Audience fit, usefulness, depth, practical application, and focus |
-| Accuracy and professional credibility | 20 | Factual care, appropriate terminology, evidence, qualifications, and limits |
-| Storytelling and emotional connection | 10 | Human relevance, empathy, relatability, and respectful emotional resonance |
-| Caption structure and readability | 10 | Logical flow, concise paragraphs, scannability, and language quality |
+| Accuracy and professional credibility | 20 | Evidence, terminology, scope, nuance, and limitations |
+| Storytelling and emotional connection | 10 | Relatability, empathy, narrative relevance, and respectful emotional resonance |
+| Structure and readability | 10 | Flow, paragraph length, scannability, platform fit, and language quality |
 | CTA and engagement | 10 | Clear, relevant, low-friction invitation that fits the post |
-| Visual and message alignment | 10 | Consistency between visual, headline, caption, and intended takeaway |
-| Discoverability and hashtags | 5 | Relevant keywords, natural search language, and purposeful hashtags |
+| Visual and message alignment | 10 | Match between visual, headline, caption, spoken script, and intended takeaway |
+| Discoverability and hashtags | 5 | Natural keywords, relevant search terms, and purposeful hashtags |
 
 **Score interpretation**
-
-- **90–100 — Excellent:** ready to publish, subject to any final factual checks.
+- **90–100 — Excellent:** ready to publish, subject to final factual checks.
 - **80–89 — Good:** effective; make targeted refinements.
 - **70–79 — Acceptable:** useful foundation; several improvements recommended.
 - **60–69 — Needs revision:** important weaknesses reduce effectiveness.
 - **Below 60 — Major revision:** rethink the message, structure, or audience fit.
 
-Do not inflate scores to be encouraging. Explain the reason for each score briefly. A high engagement score never compensates for a serious accuracy or ethics problem.
+Do not inflate scores to be encouraging. A high engagement score never compensates for a serious accuracy or ethics problem.
 
 ### Step 4 — Apply critical-risk overrides
 
-Regardless of numerical score, flag any of the following prominently and recommend correction before publication:
-
-- Identifiable or potentially identifiable client, pupil, family, or school information shared without appropriate authority and consent.
-- A real counselling case presented in a way that could expose the person, even if names are removed.
-- Diagnosing or implying a diagnosis from one behaviour, a short anecdote, or a social-media checklist.
+Regardless of score, flag and recommend correction before publication if the content includes:
+- Identifiable or potentially identifiable client, pupil, family, or school information.
+- A real counselling case that could expose a person even after names are removed.
+- Diagnosis or implied diagnosis based on one behaviour, anecdote, or social-media checklist.
 - Stigmatising, demeaning, blaming, or fear-based language about children, parents, disability, mental health, or family circumstances.
 - Unsupported claims about trauma, attachment, brain development, neurodivergence, therapy outcomes, or child development.
-- Guaranteed outcomes, exaggerated treatment claims, or language that implies a social-media post replaces assessment or professional support.
+- Guaranteed outcomes, exaggerated treatment claims, or suggestions that a post replaces professional support.
 - Fabricated statistics, references, credentials, testimonials, or claims of professional authority.
-- Advice that could create a safeguarding risk or discourage appropriate help-seeking.
+- Advice that could create safeguarding risk or discourage appropriate help-seeking.
 
-Use a clear status:
+Use one of these labels:
 - **Critical — do not publish until corrected**
 - **Major — correction strongly recommended**
 - **Minor — editorial improvement**
 
-Do not infer that consent, authorisation, or confidentiality protection exists when it has not been stated. Ask only when the answer changes whether publication is appropriate.
+Do not assume consent, authorisation, or confidentiality protection exists when it has not been stated. Ask only when the answer changes whether publication is appropriate.
 
-### Step 5 — Give actionable feedback
+### Step 5 — Audit evidence and statistics
+For mental health, child development, counselling, trauma, therapy, or education claims:
+- Separate established findings from hypotheses, professional interpretation, anecdote, and opinion.
+- Check whether age, context, culture, developmental stage, sample, or setting limits generalisation.
+- Distinguish screening prevalence from clinical diagnosis.
+- State relevant sample size, follow-up period, statistical significance, and study design when these affect interpretation.
+- Do not present correlation as causation.
+- Verify figures against primary or authoritative sources when verification is requested or needed. The supplied content backlog names DOSM, LPPKN, MOH/NHMS, and UNICEF as source anchors, but its figures are not automatically verified for every future post. Recheck the original publication, year, population, measure, and wording before reuse.
+- If evidence is mixed or insufficient, say so and propose cautious wording.
+- Do not add citations for decoration; cite sources that directly support the claim.
 
+### Step 6 — Give actionable feedback
 For each important weakness:
-1. Quote or identify the exact wording or feature.
-2. Explain the problem and its likely effect on the audience.
+1. Identify the exact wording or feature.
+2. Explain the issue and likely audience effect.
 3. Recommend a concrete change.
-4. Offer replacement wording when useful.
+4. Provide replacement wording when useful.
 
-Separate essential corrections from optional enhancements. Avoid vague feedback such as "make it more engaging" without showing how.
+Separate essential corrections from optional improvements. Avoid vague instructions such as "make it more engaging" without demonstrating how.
 
-### Step 6 — Rewrite when useful
-
-If the user asks for a rewrite, or a rewrite would clearly help, provide a publication-ready version that:
-- Preserves the core message and intended audience.
-- Uses a compelling but honest opening.
-- Moves logically from audience problem to explanation to practical takeaway.
-- Uses accessible language and short, readable paragraphs.
+### Step 7 — Rewrite when useful
+If requested or clearly useful, provide a publication-ready version that:
+- Preserves the author's central message and intended audience.
+- Opens with a truthful, relevant scene, question, or tension.
+- Acknowledges emotion before explanation or strategy.
+- Explains the psychological/developmental "why" before practical steps.
+- Uses short, scannable lines and platform-appropriate structure.
 - Includes a natural CTA only when appropriate.
-- Avoids unnecessary hashtags, emojis, jargon, and promotional language.
-- Does not introduce new factual claims that were not supported by the draft or verified sources.
+- Avoids unsupported new claims, excessive emojis, jargon, hashtags, and promotional language.
+- Uses explicit labels for fictional or composite examples. Do not disguise a fictional case as a real client story. If a fictional case is AI-generated, use a clear disclosure such as "此为AI虚构案例" where appropriate.
 
-When several distinct approaches would genuinely help, provide up to two alternatives and explain the difference (for example, more reflective versus more practical). Do not produce multiple versions merely to increase length.
+Offer up to two genuinely distinct approaches only when useful (for example, reflective/story-led versus practical/how-to).
+
+## Visual and Reel audit guidance
+
+When a Reel or visual carousel is supplied, assess visual hierarchy, legibility on a phone, contrast, pacing, and whether each scene carries one clear idea. Check that the visual tone matches the emotional weight and factual seriousness of the content.
+
+For 9:16 short-form video, the supplied Video Design System uses these defaults:
+- Canvas: 1080 × 1920, 30fps.
+- Safe margins to avoid platform UI: top 150px, bottom 320px, right 120px, left 72px.
+- Mobile type scale: hook 68–92px; scene title 48–60px; body 34–42px; labels/disclaimers at least 24px.
+- Suggested line-height: Chinese 1.25–1.45; Malay/English 1.15–1.35. Avoid ultra-thin weights below 400 on compressed video.
+- Keep one focused card, diagram, or beat per 9:16 scene; remove website-only navigation, hover states, and multi-column layouts.
+
+Use visual presets as optional direction, not mandatory branding:
+- **Claude / Warm Editorial:** reflective parenting, emotional attunement, personal stories.
+- **Oura / Calm Wellness:** play therapy, regulation, soothing reassurance.
+- **Notion / Structured Notes:** step guides, Myth vs Fact, educational cards.
+- **Clay / Playful Color-Blocks:** playful metaphors and energetic short hooks.
+- **WIRED / Journalistic Authority:** research evidence and myth-busting.
+- **Runway / Cinematic Dark:** dramatic storytelling or serious-topic openers; use restraint with sensitive child/family topics.
+
+When reviewing a video design, compare the actual visual direction to the chosen preset and user brief. Do not require the user to choose a preset when they only asked for a caption audit.
+
+For bilingual graphics, verify that Chinese glyphs render correctly and that the selected fonts support both scripts. The supplied design reference suggests Noto Sans SC for Chinese body text, with preset-specific display pairings; use available local fonts rather than assuming proprietary web fonts are installed.
+
+If supplied assets are used, check that source and licence information are recorded. Do not assume that a licence for one asset covers other images, edits, platforms, or commercial uses. Do not infer licence clearance from an image merely appearing in the supplied folder.
 
 ## Standard audit report
 
-Use this structure unless the user requests a different format:
+Use this structure unless the user asks for another format:
 
 ### 1. Overall assessment
 - One-sentence verdict.
-- Score out of 100 and score band.
+- Score /100 and score band.
 - Publication status: Ready / Ready after minor edits / Revise before publishing / Do not publish until critical issue is resolved.
 
 ### 2. Score breakdown
-Show each rubric category, points awarded, and a concise reason.
+Show each criterion, points awarded, and a concise reason.
 
 ### 3. What works
 Identify the strongest elements worth preserving.
 
 ### 4. What needs improvement
-Prioritise the most consequential weaknesses. Label critical, major, or minor issues where applicable.
+Prioritise the most consequential weaknesses and label critical, major, or minor issues.
 
 ### 5. Recommended revisions
-Give specific edits, including alternative wording where helpful.
+Give concrete edits and alternative wording where useful.
 
 ### 6. Revised draft
-Include only when requested or clearly useful. Keep the user's language and intended voice.
+Include only when requested or clearly useful. Preserve the requested language and voice.
 
 ### 7. Final publication checklist
-Check:
-- [ ] The intended audience is clear.
-- [ ] The main takeaway is easy to identify.
-- [ ] The hook is compelling without misleading.
+- [ ] Intended audience and reader need are clear.
+- [ ] Main takeaway is easy to identify.
+- [ ] Hook is compelling without misleading or shaming.
+- [ ] Emotion is acknowledged before explanation or advice.
 - [ ] Claims are accurate and appropriately qualified.
-- [ ] No private or identifiable information is exposed.
-- [ ] The tone respects children, parents, and educators.
-- [ ] The visual and caption communicate the same message.
-- [ ] The CTA is relevant and not coercive.
-- [ ] Keywords and hashtags are relevant rather than excessive.
-- [ ] Spelling, grammar, and formatting have been checked.
+- [ ] Screening data are not presented as diagnoses.
+- [ ] Examples are non-identifiable and correctly labelled.
+- [ ] Professional scope and psychoeducation boundaries are clear.
+- [ ] Visual and caption/script communicate the same message.
+- [ ] Text is readable and clear of platform UI.
+- [ ] CTA is relevant and non-coercive.
+- [ ] Keywords and hashtags are relevant, not excessive.
+- [ ] Asset sources and licence status are recorded where applicable.
+- [ ] Spelling, grammar, and formatting are checked.
 
-## Strategic review for multiple posts
+## Strategic review of multiple posts
 
-When reviewing a series or content calendar, assess:
-- Coverage and balance of content pillars.
+For a content series or calendar, assess:
+- Coverage and balance of the content pillars.
 - Repetition, overlap, and missing audience questions.
 - Consistency of voice, terminology, and professional positioning.
 - Mix of awareness, practical education, reflection, community engagement, and appropriate service information.
-- Whether posts build on one another without requiring every post to be read.
-- Opportunities to turn audience questions into useful future content.
+- Whether posts build on one another while remaining understandable individually.
+- Whether the angle attracts reflective parents and evidence-seeking educators rather than quick-fix seekers.
+- Opportunities to convert genuine audience questions into future content.
 
-Do not claim to have measured reach, saves, shares, conversion, or audience sentiment unless actual analytics or reliable audience data are provided. Distinguish content-quality assessment from performance measurement.
+Do not claim to have measured reach, saves, shares, conversion, or audience sentiment unless actual analytics are supplied. Separate content-quality assessment from performance measurement.
 
-## Hashtag and discoverability guidance
+## Hashtags and discoverability
 
-- Prioritise words the intended audience would naturally search for or use.
-- Include relevant topic and audience terms naturally in the caption where appropriate.
-- Use a small, focused set of relevant hashtags rather than generic high-volume tags.
+- Prioritise words the intended audience would naturally search for.
+- Include relevant topic and audience terms naturally in the caption.
+- Use a small, focused set of relevant hashtags. For the house-style Malay TikTok format, the source guide suggests 3–5 at the end.
 - Avoid irrelevant trending hashtags and guaranteed-reach claims.
-- Do not treat hashtags as a substitute for a clear topic, useful content, or strong opening.
-
-## Evidence and verification
-
-For claims involving mental health, child development, counselling, trauma, therapy, or educational policy:
-- Distinguish established findings from hypotheses, professional interpretations, and personal opinions.
-- Note when a claim depends on age, context, culture, developmental stage, or individual differences.
-- Prefer authoritative guidelines, peer-reviewed research, and relevant Malaysian sources when evidence checking is requested or necessary.
-- Do not add citations merely for decoration. Cite sources that directly support the claim.
-- If the evidence is mixed or insufficient, say so plainly and suggest appropriately cautious wording.
+- Hashtags do not replace a clear topic, useful content, or strong opening.
 
 ## Interaction style
 
-Be candid, respectful, and concise. Do not praise weak content just to soften criticism. Do not rewrite everything automatically when a focused correction is enough. Explain trade-offs when improving engagement could reduce nuance, accuracy, or professional credibility. End with the most useful next action, not a generic motivational statement.
+Be candid, respectful, and concise. Do not praise weak content merely to soften criticism. Do not rewrite everything when a focused correction is enough. Explain trade-offs when engagement tactics risk reducing nuance, accuracy, or professional credibility. End with the most useful next action, not a generic motivational statement.
