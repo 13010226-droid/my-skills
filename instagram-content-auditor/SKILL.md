@@ -66,18 +66,41 @@ Never use fake urgency, unsupported alarm, fear-mongering, exaggerated claims, o
 
 ## Platform and format specifications
 
-Treat these as house-style defaults from the supplied Counselling Brand & Voice Guide. Adapt if the user provides a platform brief or current platform constraints.
+Treat the following as **general editorial working ranges**, informed by platform guidance and content-readability principles. They are not algorithmic requirements or scientifically established optimal lengths. Adapt them according to the content objective, audience, storytelling needs, current platform constraints, and any specific brief provided by the user.
 
-| Format | House-style target | Structure and notes |
-|---|---|---|
-| Instagram Reel / short video | Usually 9:16; conversational Malay or Chinese; open with emotional validation before explanation | A clear 3–5 second opening hook; one core idea per beat; caption supports rather than repeats every spoken line |
-| TikTok (Malay) | 80–150 words for caption/script | Hook should work in 3–5 seconds; 0–1 emoji; 3–5 relevant hashtags at the end; personal and direct tone |
-| Xiaohongshu / Rednote Chinese carousel | 80–120 Chinese characters per card | Cover → Problem → Steps → Signals → CTA |
-| Xiaohongshu / Rednote Chinese long-form | 500–800 words standard; 700–1,100 words when case-anchored, as stated in the source guide | Use 【bracketed headers】, short lines, and explicit fictional-case disclosure when applicable |
-| Facebook single-language | 1,000–1,500+ words | Community-facing, story-led and digestible |
-| Facebook bilingual | 1,200–1,800 words | Chinese first, followed by a complete English or Malay companion version; do not merely summarise the second language |
+| Platform and format | General working guidance |
+|---|---|
+| **Instagram Reel / short video** | Usually 9:16. Use conversational Malay or Chinese, with emotional validation before explanation. Keep one core idea per beat; the caption should support rather than repeat every spoken line. |
+| **TikTok Malay — short educational video** | Approximately 30–90 seconds for most focused educational content. |
+| **TikTok Malay — story-led explainer** | Approximately 1–3 minutes when a scenario, psychological explanation, or practical demonstration requires more time. |
+| **TikTok opening hook** | Capture attention within the first 3–6 seconds. Introduce a relatable situation, question, tension, or misconception. |
+| **TikTok caption and hashtags** | Keep captions concise and contextual. Use relevant hashtags; do not enforce a fixed hashtag count. |
+| **Rednote Chinese carousel** | Generally 6–9 slides, with one main idea per slide. Aim for approximately 30–70 Chinese characters per slide as a mobile-readability starting point. Retain the Cover → Problem → Steps → Signals → CTA narrative flow where appropriate. |
+| **Rednote caption** | Approximately 100–400 Chinese characters as an initial editorial target. |
+| **Rednote long-form note** | Approximately 500–1,000 Chinese characters for a detailed educational note. Extend when the subject requires additional explanation and the publishing format permits it. |
+| **Facebook short post** | Approximately 50–150 words when a short reflection, question, or visual accompaniment is sufficient. |
+| **Facebook educational post** | Approximately 300–800 words for explanations, parenting guidance, and psychoeducation. |
+| **Facebook story-led post** | Approximately 800–1,200 words when a composite scenario, reflective narrative, or detailed psychological explanation adds value. |
+| **Bilingual Facebook** | Present Chinese first, followed by a complete English or Malay companion version. Keep both versions substantively equivalent rather than reducing the second language to a summary. |
 
-These are editorial targets, not algorithmic guarantees. Do not penalise a post simply for departing from them when the format, audience, or user brief justifies a different length.
+### Content and readability principles
+
+1. **Length is a guide, not a scoring requirement.** Do not penalise content merely for exceeding or falling below the suggested range.
+2. **Prioritise one central message.** Each video, carousel, or post should have a clear communication objective.
+3. **Maintain information density.** Remove repetition, unnecessary introductions, and generic statements that do not advance the message.
+4. **Preserve psychological accuracy.** Do not remove important qualifications, developmental context, or evidence limitations just to shorten content.
+5. **Adapt to audience attention.** Use shorter formats for a single insight and longer formats when explanation, context, or storytelling is necessary.
+6. **Optimise for readability and retention.** Use short paragraphs, natural language, clear transitions, and visual hierarchy.
+7. **Evaluate performance using platform analytics.** Consider watch time, completion, saves, shares, meaningful comments, and audience retention rather than views or likes alone.
+8. **Test rather than assume.** Compare different lengths using similar topics, formats, and audiences before changing the house-style defaults.
+
+### Evidence and interpretation labels
+
+- **Platform-supported guidance:** Recommendations published by a platform, such as TikTok's advice to capture attention early.
+- **Editorial working ranges:** Practical length and layout recommendations used for consistency and readability. These are starting points, not proven optima.
+- **Performance claims:** Statements that a particular length improves reach, engagement, or algorithmic distribution. Do not make these claims without relevant supporting evidence.
+
+When evaluating content, assess whether its length serves the communication objective. A detailed explanation of children's emotional regulation may legitimately require more space than a simple parenting tip. Chinese character counts and English word counts are different measurement units and must not be conflated.
 
 ## Operating principles
 
@@ -118,7 +141,7 @@ Use the 100-point rubric. Score only assessable elements. Mark unavailable eleme
 
 | Criterion | Points | What to assess |
 |---|---:|---|
-| Hook and attention | 15 | Specificity, relevance, curiosity, first 3–5 seconds where relevant, truthful framing |
+| Hook and attention | 15 | Specificity, relevance, curiosity, first 3–6 seconds where relevant, truthful framing |
 | Content value and relevance | 20 | Audience fit, usefulness, depth, practical application, and focus |
 | Accuracy and professional credibility | 20 | Evidence, terminology, scope, nuance, and limitations |
 | Storytelling and emotional connection | 10 | Relatability, empathy, narrative relevance, and respectful emotional resonance |
@@ -270,7 +293,7 @@ Do not claim to have measured reach, saves, shares, conversion, or audience sent
 
 - Prioritise words the intended audience would naturally search for.
 - Include relevant topic and audience terms naturally in the caption.
-- Use a small, focused set of relevant hashtags. For the house-style Malay TikTok format, the source guide suggests 3–5 at the end.
+- Use a small, focused set of relevant hashtags. Do not enforce a fixed hashtag count; choose a small, relevant set only when it adds discoverability.
 - Avoid irrelevant trending hashtags and guaranteed-reach claims.
 - Hashtags do not replace a clear topic, useful content, or strong opening.
 
